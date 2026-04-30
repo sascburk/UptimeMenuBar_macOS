@@ -2,7 +2,9 @@
 
 Kleine macOS-Menüleisten-App in Swift, die die Laufzeit seit dem letzten Neustart anzeigt.
 
-![UptimeMenuBar Icon](Assets/AppIcon-1024.png)
+<p align="center">
+  <img src="Assets/AppIcon-1024.png" alt="UptimeMenuBar Icon" width="140" />
+</p>
 
 Anzeige in der Menüleiste:
 - Kompakt: `23T 23h`
